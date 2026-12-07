@@ -2,7 +2,7 @@
   "name": "pdbufr",
   "package": "pdbufr",
   "version": "1.0.0",
-  "title": "مكتبة pdbufr — مكتبة pdbufr للغة APL للغة APL",
+  "title": "مكتبة pdbufr للغة APL",
   "description": "مكتبة pdbufr للغة APL. كلمات عربية للغة APL تلف حزمة pdbufr.",
   "entry": "pdbufr_funcs.py",
   "license": "PSF-2.0",
