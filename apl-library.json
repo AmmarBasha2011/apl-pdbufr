@@ -1,20 +1,20 @@
 {
-  "name": "pdbufr",
-  "package": "pdbufr",
-  "version": "1.0.0",
-  "title": "مكتبة pdbufr للغة APL",
-  "description": "مكتبة pdbufr للغة APL. كلمات عربية للغة APL تلف حزمة pdbufr.",
-  "entry": "pdbufr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pdbufr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pdbufr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pdbufr"
+ "name": "pdbufr",
+ "package": "pdbufr",
+ "version": "1.0.0",
+ "title": "مكتبة pdbufr للغة APL",
+ "description": "قراءة بيانات الأرصاد بصيغة BUFR بأسماء عربية: الجداول والأعاصير المدارية.",
+ "entry": "pdbufr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pdbufr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pdbufr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pdbufr"
 }
